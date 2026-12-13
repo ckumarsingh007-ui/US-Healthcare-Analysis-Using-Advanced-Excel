@@ -262,6 +262,7 @@ These are analytical recommendations based on the dataset, not medical diagnoses
 - AVERAGE
 - AVERAGEIF
 - COUNT
+- COUNTA
 - COUNTIF
 - COUNTIFS
 - SUMIF
