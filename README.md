@@ -1,2 +1,2 @@
 # US-Healthcare-Analysis-Using-Advanced-Excel
-Performed end-to-end data analysis using Advanced Excel and Power Query. Cleaned and transformed raw data, established relationships, and developed interactive dashboards with charts, graphs, slicers, and calculated metrics to generate meaningful business insights and support data-driven decision-making.
+An end-to-end data analytics project examining patient, admission, and insurance records across 100 hospitals to evaluate healthcare costs, demographic patterns, and operational trends. Built in Microsoft Excel using Power Query, Excel Data Modeling, calculated metrics, charts and graphs, and interactive slicers to present clear, actionable insights for leadership.
